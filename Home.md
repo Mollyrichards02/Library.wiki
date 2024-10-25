@@ -1,5 +1,6 @@
 # Individual Components of the Library System 
-## **Book Class**
+
+## Book Class
 
 **Purpose: Manages book information, including title, author, publication year, and loan status.**
 **Key Methods:**
@@ -14,7 +15,7 @@ Librarian Class
 **viewAllLibrarians():** Displays a list of all registered librarians.
 **Attributes:** Includes name, employeeID, and a static list to store librarians.
 
-**## Loan Class**
+## Loan Class
 
 **Purpose: Manages book loans, including tracking which books are loaned out and to whom.**
 Key Methods:
@@ -22,7 +23,7 @@ Key Methods:
 **viewAllLoans():** Displays all active loans.
 **Attributes:** Contains details like loanID, bookTitle, memberName, and dueDate.
 
-**## Member Class**
+## Member Class
 
 **Purpose: Represents library members and manages their information, including name and membership type.**
 Key Methods:
@@ -30,14 +31,14 @@ Key Methods:
 **viewAllMembers():** Displays a list of all registered members.
 **Attributes:** Includes name, membershipID, and membershipType.
 
-## **DatabaseConnection Class**
+## DatabaseConnection Class
 
 **Purpose: Handles the connection to the MySQL database.**
 Key Methods:
 **getConnection():** Establishes and returns a connection to the database.
 **Attributes:** Contains database connection details like URL, username, and password.
 
-## **LibraryManagementSystem Class**
+## LibraryManagementSystem Class
 
 **Purpose: Acts as the main interface for interacting with the library management features.**
 Key Methods:
@@ -45,14 +46,14 @@ Key Methods:
 **menu():** Handles user input and directs to appropriate actions (like adding books, members, etc.).
 **Attributes:** None specific, but manages interaction with other classes.
 
-**## Main Class**
+## Main Class
 
 **Purpose: The entry point of the application.**
 Key Method:
 **main():** Calls the menu method of the LibraryManagementSystem class to start the application.
 Attributes: None.
 
-**## How They Work Together**
+# How They Work Together
 **Overall Structure:** The system is organized into separate classes for books, librarians, loans, and members, which encapsulate related functionality. This modular design enhances maintainability and clarity.
 **User Interaction:** The LibraryManagementSystem class serves as the control center, displaying a menu and directing user actions to the appropriate classes (e.g., creating a book or a member).
 **Data Management:** The DatabaseConnection class facilitates database operations, allowing other classes to save and retrieve data from a central database.
