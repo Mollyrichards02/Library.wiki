@@ -46,8 +46,8 @@
 
 **Key Methods:**
 
-****getConnection():** Establishes and returns a connection to the database.**
-****Attributes:** Contains database connection details like URL, username, and password.**
+* **getConnection():** Establishes and returns a connection to the database.
+* **Attributes:** Contains database connection details like URL, username, and password.
 
 ## LibraryManagementSystem Class
 
