@@ -1,6 +1,6 @@
 # Individual Components of the Library System 
 
-### [Book Class](https://github.com/Mollyrichards02/Library/wiki/Book)
+## [Book Class](https://github.com/Mollyrichards02/Library/wiki/Book)
 
 **Purpose: Manages book information, including title, author, publication year, and loan status.**
 
@@ -10,7 +10,7 @@
 * **viewAllBooks():** Displays all books in the system.
 * **Attributes:** Includes properties like title, author, yearPublished, and a unique bookID.
 
-## Librarian Class
+## [Librarian Class](https://github.com/Mollyrichards02/Library/wiki/Librarian)
 
 **Purpose: Represents librarians, managing their information such as name and employee ID.**
 
@@ -20,7 +20,7 @@
 * **viewAllLibrarians():** Displays a list of all registered librarians.
 * **Attributes:** Includes name, employeeID, and a static list to store librarians.
 
-## Loan Class
+## [Loan Class](https://github.com/Mollyrichards02/Library/wiki/Loan)
 
 **Purpose: Manages book loans, including tracking which books are loaned out and to whom.**
 
@@ -30,7 +30,7 @@
 * **viewAllLoans():** Displays all active loans.
 * **Attributes:** Contains details like loanID, bookTitle, memberName, and dueDate.
 
-## Member Class
+## [Member Class](https://github.com/Mollyrichards02/Library/wiki/Member)
 
 **Purpose: Represents library members and manages their information, including name and membership type.**
 
@@ -40,7 +40,7 @@
 * **viewAllMembers():** Displays a list of all registered members.
 * **Attributes:** Includes name, membershipID, and membershipType.
 
-## DatabaseConnection Class
+## [DatabaseConnection Class](https://github.com/Mollyrichards02/Library/wiki/DatabaseConnection)
 
 **Purpose: Handles the connection to the MySQL database.**
 
@@ -49,7 +49,7 @@
 * **getConnection():** Establishes and returns a connection to the database.
 * **Attributes:** Contains database connection details like URL, username, and password.
 
-## LibraryManagementSystem Class
+## [LibraryManagementSystem Class](https://github.com/Mollyrichards02/Library/wiki/LibraryManagementSystem)
 
 **Purpose: Acts as the main interface for interacting with the library management features.**
 
@@ -59,19 +59,19 @@
 * **menu():** Handles user input and directs to appropriate actions (like adding books, members, etc.).
 * **Attributes:** None specific, but manages interaction with other classes.
 
-## Main Class
+## [Main Class](https://github.com/Mollyrichards02/Library/wiki/Main)
 
 **Purpose: The entry point of the application.**
 
 **Key Method:**
 
 * **main():** Calls the menu method of the LibraryManagementSystem class to start the application.
-* Attributes: None.
+* **Attributes:** None.
 
 # How They Work Together
 * **Overall Structure:** The system is organized into separate classes for books, librarians, loans, and members, which encapsulate related functionality. This modular design enhances maintainability and clarity.
 * **User Interaction:** The LibraryManagementSystem class serves as the control center, displaying a menu and directing user actions to the appropriate classes (e.g., creating a book or a member).
 * **Data Management:** The DatabaseConnection class facilitates database operations, allowing other classes to save and retrieve data from a central database.
-* **Execution Flow: **The Main class starts the application, invoking the LibraryManagementSystem.menu() method, which guides the user through various library operations, ensuring an interactive experience.
+* **Execution Flow:** The Main class starts the application, invoking the LibraryManagementSystem.menu() method, which guides the user through various library operations, ensuring an interactive experience.
 
 Together, these components create a cohesive library management system, allowing users to efficiently manage books, members, loans, and librarians while interacting with a backend database for persistent data storage.
