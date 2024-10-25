@@ -1,4 +1,4 @@
-Breakdown of the `Librarian` class that is part of a library management system. The class handles librarian records, including creating new librarians and displaying a list of all registered librarians. Here’s a breakdown of the code:
+Breakdown of the `Librarian` class that is part of the library management system. The class handles librarian records, including creating new librarians and displaying a list of all registered librarians. Here’s a breakdown of the code:
 
 ### Class and Attributes
 - **Class Declaration**: `public class Librarian` defines the `Librarian` class.
