@@ -10,6 +10,15 @@
 * **viewAllBooks():** Displays all books in the system.
 * **Attributes:** Includes properties like title, author, yearPublished, and a unique bookID.
 
+## [DatabaseConnection Class](https://github.com/Mollyrichards02/Library/wiki/DatabaseConnection)
+
+**Purpose: Handles the connection to the MySQL database.**
+
+**Key Methods:**
+
+* **getConnection():** Establishes and returns a connection to the database.
+* **Attributes:** Contains database connection details like URL, username, and password.
+
 ## [Librarian Class](https://github.com/Mollyrichards02/Library/wiki/Librarian)
 
 **Purpose: Represents librarians, managing their information such as name and employee ID.**
@@ -19,35 +28,6 @@
 * **createLibrarian():** Allows adding a new librarian and saving their details.
 * **viewAllLibrarians():** Displays a list of all registered librarians.
 * **Attributes:** Includes name, employeeID, and a static list to store librarians.
-
-## [Loan Class](https://github.com/Mollyrichards02/Library/wiki/Loan)
-
-**Purpose: Manages book loans, including tracking which books are loaned out and to whom.**
-
-**Key Methods:**
-
-* **createLoan():** Facilitates the process of creating a loan by selecting a book and a member.
-* **viewAllLoans():** Displays all active loans.
-* **Attributes:** Contains details like loanID, bookTitle, memberName, and dueDate.
-
-## [Member Class](https://github.com/Mollyrichards02/Library/wiki/Member)
-
-**Purpose: Represents library members and manages their information, including name and membership type.**
-
-**Key Methods:**
-
-* **createMember():** Allows the addition of new members and their details.
-* **viewAllMembers():** Displays a list of all registered members.
-* **Attributes:** Includes name, membershipID, and membershipType.
-
-## [DatabaseConnection Class](https://github.com/Mollyrichards02/Library/wiki/DatabaseConnection)
-
-**Purpose: Handles the connection to the MySQL database.**
-
-**Key Methods:**
-
-* **getConnection():** Establishes and returns a connection to the database.
-* **Attributes:** Contains database connection details like URL, username, and password.
 
 ## [LibraryManagementSystem Class](https://github.com/Mollyrichards02/Library/wiki/LibraryManagementSystem)
 
@@ -59,6 +39,16 @@
 * **menu():** Handles user input and directs to appropriate actions (like adding books, members, etc.).
 * **Attributes:** None specific, but manages interaction with other classes.
 
+## [Loan Class](https://github.com/Mollyrichards02/Library/wiki/Loan)
+
+**Purpose: Manages book loans, including tracking which books are loaned out and to whom.**
+
+**Key Methods:**
+
+* **createLoan():** Facilitates the process of creating a loan by selecting a book and a member.
+* **viewAllLoans():** Displays all active loans.
+* **Attributes:** Contains details like loanID, bookTitle, memberName, and dueDate.
+
 ## [Main Class](https://github.com/Mollyrichards02/Library/wiki/Main)
 
 **Purpose: The entry point of the application.**
@@ -67,6 +57,16 @@
 
 * **main():** Calls the menu method of the LibraryManagementSystem class to start the application.
 * **Attributes:** None.
+
+## [Member Class](https://github.com/Mollyrichards02/Library/wiki/Member)
+
+**Purpose: Represents library members and manages their information, including name and membership type.**
+
+**Key Methods:**
+
+* **createMember():** Allows the addition of new members and their details.
+* **viewAllMembers():** Displays a list of all registered members.
+* **Attributes:** Includes name, membershipID, and membershipType.
 
 # How They Work Together
 * **Overall Structure:** The system is organized into separate classes for books, librarians, loans, and members, which encapsulate related functionality. This modular design enhances maintainability and clarity.
