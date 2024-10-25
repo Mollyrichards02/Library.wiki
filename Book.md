@@ -1,4 +1,4 @@
-Breakdown of the `Book` class that is part of a library management system. The class provides functionalities to manage book records, including adding books to a list, storing them in a database, and retrieving information about the books. Here’s a detailed breakdown of the code:
+Breakdown of the `Book` class that is part of the library management system. The class provides functionalities to manage book records, including adding books to a list, storing them in a database, and retrieving information about the books. Here’s a detailed breakdown of the code:
 
 ### Class and Attributes
 - **Class Declaration**: `public class Book` defines a class named `Book`.
