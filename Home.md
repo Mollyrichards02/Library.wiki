@@ -65,8 +65,8 @@
 
 **Key Method:**
 
-**main():** Calls the menu method of the LibraryManagementSystem class to start the application.
-Attributes: None.
+* **main():** Calls the menu method of the LibraryManagementSystem class to start the application.
+* Attributes: None.
 
 # How They Work Together
 * **Overall Structure:** The system is organized into separate classes for books, librarians, loans, and members, which encapsulate related functionality. This modular design enhances maintainability and clarity.
