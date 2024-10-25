@@ -1,6 +1,6 @@
 # Individual Components of the Library System 
 
-## Book Class
+### [Book Class](https://github.com/Mollyrichards02/Library/wiki/Book)
 
 **Purpose: Manages book information, including title, author, publication year, and loan status.**
 
