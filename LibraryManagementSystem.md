@@ -1,9 +1,9 @@
 Breakdown of the LibraryManagementSystem class
 
-1. **Imports and Class Definition**: 
+## **Imports and Class Definition**: 
    - The code imports the `Scanner` class for user input and defines a public class called `LibraryManagementSystem`.
 
-2. **Menu Display**:
+**Menu Display**:
    - The `displayMenu()` method prints a list of options that users can choose from, such as adding books or members, viewing information, and exiting the program.
 
 3. **Main Menu Logic**:
