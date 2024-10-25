@@ -1,4 +1,4 @@
-# Breakdown of the LibraryManagementSystem class
+Breakdown of the LibraryManagementSystem class
 
 1. **Imports and Class Definition**: 
    - The code imports the `Scanner` class for user input and defines a public class called `LibraryManagementSystem`.
