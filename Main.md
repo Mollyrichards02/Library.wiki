@@ -1,4 +1,4 @@
-The `Main` class is the entry point of the Java application, specifically designed to run the library management system. Here’s a breakdown of what the code does:
+The `Main` class is the entry point of the Java application, specifically designed to run the library management system. Here’s a breakdown of what it does:
 
 ### Class Declaration
 - **`public class Main`**: This defines the `Main` class, which is standard practice in Java for the class containing the `main` method.
